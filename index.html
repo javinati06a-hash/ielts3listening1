@@ -1,0 +1,1995 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Rocha’s English Class: IELTS 3 Unit 1 Listening</title>
+  <!-- Google Fonts: Inter & Oswald for a professional yet youthful high school vibe -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            steelers: {
+              black: '#101820',
+              gold: '#FFB612',
+              goldHover: '#e5a20d',
+              charcoal: '#1C2630',
+              slate: '#263340',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Oswald', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Chart.js for colorful Results Dashboard graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <style>
+    /* Smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Shiny Electric Blue Border required around ALL answer boxes, name, date */
+    .shiny-blue-input {
+      border: 2px solid #00BFFF !important;
+      box-shadow: 0 0 10px rgba(0, 191, 255, 0.55), inset 0 0 4px rgba(0, 191, 255, 0.2) !important;
+      border-radius: 0.5rem;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+    }
+    .shiny-blue-input:focus {
+      outline: none !important;
+      border-color: #38bdf8 !important;
+      box-shadow: 0 0 16px rgba(0, 212, 255, 0.9), 0 0 4px #ffffff inset !important;
+    }
+    .shiny-blue-input:disabled {
+      opacity: 0.85;
+      cursor: not-allowed;
+    }
+
+    /* Correct / Incorrect visual states after checking */
+    .answer-correct {
+      border: 2px solid #22c55e !important;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.55) !important;
+      background-color: rgba(34, 197, 94, 0.12) !important;
+    }
+    .answer-incorrect {
+      border: 2px solid #ef4444 !important;
+      box-shadow: 0 0 10px rgba(239, 68, 68, 0.55) !important;
+      background-color: rgba(239, 68, 68, 0.12) !important;
+    }
+
+    /* Custom audio player styling */
+    audio {
+      width: 100%;
+      border-radius: 9999px;
+      height: 44px;
+    }
+
+    /* Equal size image container for Task 3 */
+    .equal-img-box {
+      aspect-ratio: 4 / 3;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 0.75rem;
+    }
+    .equal-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Hide scrollbar on quick nav pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Fade-in animation for active section */
+    .section-card {
+      display: none;
+      animation: fadeSlideIn 0.28s ease-out;
+    }
+    .section-card.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Print styling: start cleanly at the top of the page */
+    @media print {
+      @page {
+        margin: 12mm;
+        size: auto;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #101820 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .section-card {
+        display: none !important;
+      }
+      #section-results {
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .print-card {
+        break-inside: avoid;
+        border: 1px solid #cbd5e1 !important;
+        background: #ffffff !important;
+        color: #101820 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-steelers-black dark:bg-steelers-black dark:text-slate-100 min-h-screen transition-colors duration-300 font-sans">
+
+  <!-- Sticky Top Header & Progress Bar -->
+  <header class="sticky top-0 z-50 bg-steelers-black text-white border-b-4 border-steelers-gold shadow-lg no-print">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand / Title -->
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-full bg-steelers-gold text-steelers-black flex items-center justify-center font-display font-bold text-xl shadow-md shrink-0">
+          <i class="fa-solid fa-headphones-simple"></i>
+        </div>
+        <div class="truncate">
+          <h1 class="font-display font-bold text-base sm:text-xl tracking-wide uppercase text-steelers-gold leading-tight truncate">
+            Mr. Rocha’s English Class
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-300 font-medium truncate">
+            IELTS 3 &bull; Unit 1 Listening
+          </p>
+        </div>
+      </div>
+
+      <!-- Controls: Submit Early + Dark/Light Mode Toggle -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          onclick="openResultsView()"
+          class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold text-xs sm:text-sm px-3 sm:px-4 py-2 rounded-lg shadow transition flex items-center gap-1.5"
+          title="Submit & View Results anytime"
+        >
+          <i class="fa-solid fa-chart-column"></i>
+          <span>Submit &amp; Results</span>
+        </button>
+
+        <button
+          id="themeToggleBtn"
+          type="button"
+          onclick="toggleTheme()"
+          class="bg-slate-800 hover:bg-slate-700 border border-steelers-gold/60 text-steelers-gold px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5"
+          aria-label="Toggle Dark or Light Mode"
+        >
+          <i id="themeIcon" class="fa-solid fa-sun"></i>
+          <span id="themeText" class="hidden sm:inline">Light Mode</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 pb-2">
+      <div class="flex items-center justify-between text-[11px] sm:text-xs font-semibold text-slate-300 mb-1">
+        <span id="progressLabel">Introduction &bull; Step 1 of 17</span>
+        <span id="checkedCountLabel">0 / 16 Tasks Checked</span>
+      </div>
+      <div class="w-full h-2.5 bg-slate-700 rounded-full overflow-hidden">
+        <div id="progressBarFill" class="h-full bg-gradient-to-r from-steelers-gold via-yellow-300 to-sky-400 transition-all duration-500 rounded-full" style="width: 5%;"></div>
+      </div>
+    </div>
+
+    <!-- Quick-Jump Pill Bar -->
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 pb-2.5">
+      <div id="quickNavPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-5xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
+
+    <!-- Message Toast Box (instead of alert) -->
+    <div id="toastBanner" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-steelers-black text-white border-2 border-steelers-gold rounded-xl shadow-2xl px-4 py-3 flex items-start gap-3 no-print">
+      <i id="toastIcon" class="fa-solid fa-circle-info text-steelers-gold text-lg mt-0.5"></i>
+      <div class="text-sm font-medium" id="toastMsg">Notification</div>
+    </div>
+
+    <!-- ======================== SECTION 0: INTRODUCTION ======================== -->
+    <section id="section-0" class="section-card active bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-col md:flex-row gap-6 items-center mb-6">
+        <div class="flex-1 space-y-3">
+          <span class="inline-flex items-center gap-1.5 bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs tracking-wider px-3 py-1 rounded-full">
+            <i class="fa-solid fa-bolt"></i> Unit 1 &bull; Listening Mastery
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-steelers-black dark:text-white uppercase">
+            Mr. Rocha’s English Class:<br />
+            <span class="text-amber-600 dark:text-steelers-gold">IELTS 3 Unit 1 Listening</span>
+          </h2>
+          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+            Welcome! Work through each task step by step. Enter your name and date below, listen closely to the audio tracks, and click <strong>Check Answers</strong> in each task to lock in your score and get instant feedback.
+          </p>
+        </div>
+
+        <!-- Image1: ONLY shown in the Introduction section -->
+        <div class="w-full md:w-72 lg:w-80 shrink-0 rounded-xl overflow-hidden border-2 border-steelers-gold bg-slate-200 dark:bg-steelers-slate p-2 flex items-center justify-center">
+          <img
+            src="Image1.jpg"
+            alt="Unit 1 Introduction Image"
+            class="w-full h-auto max-h-60 object-contain rounded-lg"
+            onerror="this.onerror=null; this.src='Image1.png'; this.onerror=function(){this.src='https://placehold.co/600x400/101820/FFB612?text=Image1+-+IELTS+Unit+1';};"
+          />
+        </div>
+      </div>
+
+      <!-- Student Name & Date Inputs (Shiny Blue Border) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 dark:bg-steelers-slate/70 p-4 sm:p-5 rounded-xl border border-slate-200 dark:border-slate-600 mb-6">
+        <div>
+          <label for="studentName" class="block text-sm font-bold mb-1.5 text-steelers-black dark:text-steelers-gold">
+            <i class="fa-solid fa-user mr-1"></i> Student Full Name
+          </label>
+          <input
+            type="text"
+            id="studentName"
+            placeholder="Type your full name..."
+            class="shiny-blue-input w-full px-3.5 py-2.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm sm:text-base"
+          />
+        </div>
+        <div>
+          <label for="studentDate" class="block text-sm font-bold mb-1.5 text-steelers-black dark:text-steelers-gold">
+            <i class="fa-solid fa-calendar-days mr-1"></i> Date (Select from Calendar)
+          </label>
+          <input
+            type="date"
+            id="studentDate"
+            class="shiny-blue-input w-full px-3.5 py-2.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm sm:text-base"
+          />
+        </div>
+      </div>
+
+      <!-- Learning Objectives -->
+      <div class="bg-steelers-black text-white rounded-xl p-5 border-l-4 border-steelers-gold">
+        <h3 class="font-display text-lg sm:text-xl font-bold uppercase tracking-wide text-steelers-gold mb-3">
+          <i class="fa-solid fa-bullseye mr-2"></i>In This Unit You Will Learn How To:
+        </h3>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm sm:text-base">
+          <li class="flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-check text-steelers-gold mt-1"></i>
+            <span>Successfully deal with Section 1 form completion tasks</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-check text-steelers-gold mt-1"></i>
+            <span>Correctly understand names and numbers</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-check text-steelers-gold mt-1"></i>
+            <span>Develop your paraphrasing skills for multiple-choice questions</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <i class="fa-solid fa-circle-check text-steelers-gold mt-1"></i>
+            <span>Understand and use future time conditionals</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Navigation Footer -->
+      <div class="mt-6 flex justify-end">
+        <button type="button" onclick="goToSection(1)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-6 py-3 rounded-xl shadow-lg transition flex items-center gap-2 text-sm sm:text-base">
+          Start Task 1 <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 1: DISCUSSION ======================== -->
+    <section id="section-1" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 1 &bull; Speaking / Discussion</span>
+        <span id="badge-task1" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Dream City Preferences</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Think of a city you would like to spend some time in. Discuss with a partner which options you would prefer and explain why.
+      </p>
+
+      <div class="mb-5">
+        <label class="block text-sm font-bold mb-1.5 text-steelers-black dark:text-steelers-gold">City Name</label>
+        <input type="text" id="t1-city" placeholder="e.g., Tokyo, Pittsburgh, London..." class="shiny-blue-input w-full sm:w-96 px-3.5 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+      </div>
+
+      <div id="t1-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task1" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm text-slate-800 dark:text-slate-100"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(0)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task1" onclick="checkTask1()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(2)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 2: VOCABULARY ODD ONE OUT ======================== -->
+    <section id="section-2" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 2 &bull; Vocabulary</span>
+        <span id="badge-task2" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Find the Odd One Out</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Read these sentences about going on a city tour. For each group of words in bold (1–7), select which word is <strong>NOT</strong> a synonym of the others (or select <em>No synonyms</em>), and briefly explain how it differs.
+      </p>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/60 p-4 rounded-xl border border-slate-200 dark:border-slate-600 text-sm sm:text-base leading-relaxed space-y-3 mb-6">
+        <p>‘As long as you (1) <strong class="text-amber-700 dark:text-steelers-gold">book / select / reserve</strong> your tickets online at least 24 hours in advance, you can get a special (2) <strong class="text-amber-700 dark:text-steelers-gold">discount / reduction / bargain</strong> of 10%.’</p>
+        <p>‘Hi, my name is Lucy and I’m going to be your (3) <strong class="text-amber-700 dark:text-steelers-gold">curator / presenter / guide</strong> for today’s visit of the Trumpington Tower Museum. Can I remind you that all (4) <strong class="text-amber-700 dark:text-steelers-gold">visitors / explorers / guests</strong> will need to show their tickets at the (5) <strong class="text-amber-700 dark:text-steelers-gold">guard room / front desk / main entrance</strong> as soon as they come in.’</p>
+        <p>‘When the tour finishes, you will have some free time to (6) <strong class="text-amber-700 dark:text-steelers-gold">explore / navigate / wander around</strong> the town centre for 30 minutes. The tour bus will (7) <strong class="text-amber-700 dark:text-steelers-gold">pick us up / collect us / let us on</strong> at 15:45 in the town square, next to the monument, and it will leave on time, provided everyone is on board.’</p>
+      </div>
+
+      <div id="t2-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task2" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(1)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task2" onclick="checkTask2()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(3)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 3: PREDICTION + IMAGE2 & IMAGE3 ======================== -->
+    <section id="section-3" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 3 &bull; Prediction</span>
+        <span id="badge-task3" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Museum of London Life Website</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        What words might you expect to read in the gaps? Think of possibilities and type one word or phrase in each blank.
+      </p>
+
+      <!-- Image2 and Image3 side by side, SAME size -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+        <div class="equal-img-box border-2 border-steelers-gold bg-slate-200 dark:bg-steelers-slate shadow-md">
+          <img
+            src="Image2.jpg"
+            alt="Museum of London Life Image 2"
+            onerror="this.onerror=null; this.src='Image2.png'; this.onerror=function(){this.src='https://placehold.co/600x450/101820/FFB612?text=Image2';};"
+          />
+        </div>
+        <div class="equal-img-box border-2 border-steelers-gold bg-slate-200 dark:bg-steelers-slate shadow-md">
+          <img
+            src="Image3.jpg"
+            alt="Museum of London Life Image 3"
+            onerror="this.onerror=null; this.src='Image3.png'; this.onerror=function(){this.src='https://placehold.co/600x450/101820/FFB612?text=Image3';};"
+          />
+        </div>
+      </div>
+
+      <!-- Website Mockup -->
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 rounded-xl border border-slate-300 dark:border-slate-600 overflow-hidden mb-5">
+        <div class="bg-steelers-black text-white px-4 py-3 text-center">
+          <div class="font-display text-base sm:text-lg font-bold text-steelers-gold uppercase">LONDON – FROM COUNTRYSIDE VILLAGE TO URBAN METROPOLIS</div>
+          <div class="flex justify-center gap-4 text-[11px] sm:text-xs tracking-widest uppercase text-slate-300 mt-1">
+            <span>HOME</span><span>ABOUT</span><span>PHOTOS</span><span>CONTACT</span>
+          </div>
+        </div>
+        <div class="p-4 sm:p-6 text-sm sm:text-base leading-loose">
+          The Museum of London Life takes you on a thrilling journey from
+          <span class="font-bold text-amber-600 dark:text-steelers-gold">1</span>
+          <input type="text" id="t3-1" placeholder="prediction..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+          times in the city to modern-day life and beyond. Your trip through history begins with a look at how
+          <span class="font-bold text-amber-600 dark:text-steelers-gold">2</span>
+          <input type="text" id="t3-2" placeholder="prediction..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+          humans used to live when London was just open countryside. This is followed by a ‘walk through the ages’. In every room you are surrounded by fascinating exhibits – images, photos, maps and all kinds of
+          <span class="font-bold text-amber-600 dark:text-steelers-gold">3</span>
+          <input type="text" id="t3-3" placeholder="prediction..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+          from years gone by. After you leave the here-and-now, when you have finished the
+          <span class="font-bold text-amber-600 dark:text-steelers-gold">4</span> ‘<input type="text" id="t3-4" placeholder="prediction..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" /> London’
+          section, you will be transported into the final era – the
+          <span class="font-bold text-amber-600 dark:text-steelers-gold">5</span>
+          <input type="text" id="t3-5" placeholder="prediction..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+          century, to be precise – as you look at how the city might continue to evolve in the future.
+        </div>
+      </div>
+
+      <div id="feedback-task3" class="hidden mt-4 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(2)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task3" onclick="checkTask3()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(4)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 4: LISTENING GAP FILL (Audio1) ======================== -->
+    <section id="section-4" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 4 &bull; Listening Gap Fill</span>
+        <span id="badge-task4" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Listen &amp; Complete (Audio1)</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Listen to a guide talking to a group of visitors to the Museum of London Life. Write <strong>ONE WORD AND/OR A NUMBER</strong> in each gap.
+      </p>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-5">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio1 &ndash; Museum Guide</div>
+        <audio controls>
+          <source src="Audio1.mp3" type="audio/mpeg" />
+          <source src="Audio1.wav" type="audio/wav" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 p-4 sm:p-6 rounded-xl border border-slate-300 dark:border-slate-600 text-sm sm:text-base leading-loose">
+        The Museum of London Life takes you on a thrilling journey from
+        <span class="font-bold text-amber-600 dark:text-steelers-gold">1</span>
+        <input type="text" id="t4-1" placeholder="1 word..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        times in the city to modern-day life and beyond. Your trip through history begins with a look at how
+        <span class="font-bold text-amber-600 dark:text-steelers-gold">2</span>
+        <input type="text" id="t4-2" placeholder="1 word..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        humans used to live when London was just open countryside. This is followed by a ‘walk through the ages’. In every room you are surrounded by fascinating exhibits – images, photos, maps and all kinds of
+        <span class="font-bold text-amber-600 dark:text-steelers-gold">3</span>
+        <input type="text" id="t4-3" placeholder="1 word..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        from years gone by. After you leave the here-and-now, when you have finished the
+        <span class="font-bold text-amber-600 dark:text-steelers-gold">4</span> ‘<input type="text" id="t4-4" placeholder="1 word..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" /> London’
+        section, you will be transported into the final era – the
+        <span class="font-bold text-amber-600 dark:text-steelers-gold">5</span>
+        <input type="text" id="t4-5" placeholder="number/word..." class="shiny-blue-input w-36 px-2.5 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        century, to be precise – as you look at how the city might continue to evolve in the future.
+      </div>
+
+      <div id="feedback-task4" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(3)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task4" onclick="checkTask4()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(5)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 5: PARAPHRASING (Audio1) ======================== -->
+    <section id="section-5" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 5 &bull; Paraphrasing</span>
+        <span id="badge-task5" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Paraphrasing the Brochure (Audio1)</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Listen again to the guide and read the script. Type the words the guide uses to paraphrase each brochure phrase.
+      </p>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-4">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio1 &ndash; Museum Guide</div>
+        <audio controls>
+          <source src="Audio1.mp3" type="audio/mpeg" />
+          <source src="Audio1.wav" type="audio/wav" />
+        </audio>
+      </div>
+
+      <details class="mb-5 bg-slate-100 dark:bg-steelers-slate p-4 rounded-xl border border-slate-300 dark:border-slate-600">
+        <summary class="font-bold text-sm sm:text-base cursor-pointer text-amber-700 dark:text-steelers-gold">
+          <i class="fa-solid fa-scroll mr-1"></i> Click to Read the Guide's Script
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+          <strong>Guide:</strong> Ladies and gentlemen, welcome to the Museum of London Life. My name’s Peter, and I’ll be your guide taking you through your exciting visit, which lasts for approximately ninety minutes, and traces the history of this vast and ever-changing city. But before we eventually arrive back here in the present, we begin our walk in ancient London, where we’re going to take a look at life from the point of view of prehistoric men, women and children, looking at how they lived thousands of years ago, when all this around us was fields. At this point, London was little more than a few settlements dotted about here and there. Certainly nothing like the metropolis you see surrounding you today. So, from there, the walk allows you to see the city grow as you progress through the exhibits and take in the fascinating pieces of history that have been found and donated to the museum over the years – including maps, photos, images and thousands of other objects here. And finally, when we leave the part of the exhibition called ‘Contemporary London’, we’ll move away from our present, here in the 21st century and head off into the 22nd.
+        </p>
+      </details>
+
+      <div id="t5-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task5" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(4)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task5" onclick="checkTask5()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(6)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 6: FORM COMPLETION (Audio2) ======================== -->
+    <section id="section-6" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 6 &bull; Form Completion</span>
+        <span id="badge-task6" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Booking Form (Audio2)</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        You will hear an employee at the Museum of London Life taking a booking. Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.
+      </p>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-5">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio2 &ndash; Booking Call</div>
+        <audio controls>
+          <source src="Audio2.mp3" type="audio/mpeg" />
+          <source src="Audio2.wav" type="audio/wav" />
+        </audio>
+      </div>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 rounded-xl border-2 border-steelers-gold/60 overflow-hidden">
+        <div class="bg-steelers-black text-white px-5 py-3 flex flex-wrap justify-between items-center">
+          <span class="font-display font-bold text-steelers-gold text-lg uppercase">Museum of London Life</span>
+          <span class="text-xs uppercase tracking-widest text-slate-300">Booking Form</span>
+        </div>
+        <div class="p-4 sm:p-6 space-y-3 text-sm sm:text-base">
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">1. Name:</label>
+            <input type="text" id="t6-1" class="shiny-blue-input sm:col-span-2 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">2. Address:</label>
+            <div class="sm:col-span-2 flex flex-wrap items-center gap-2">
+              <input type="text" id="t6-2" class="shiny-blue-input flex-1 min-w-[160px] px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+              <span>Road, London,</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">3. Postcode:</label>
+            <input type="text" id="t6-3" class="shiny-blue-input sm:col-span-2 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">4. Telephone:</label>
+            <input type="text" id="t6-4" class="shiny-blue-input sm:col-span-2 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">5. Discounts (10+ people):</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <input type="text" id="t6-5" class="shiny-blue-input w-28 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> <span>%</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">6. Discounts (Students):</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <input type="text" id="t6-6" class="shiny-blue-input w-28 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> <span>%</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">7. Students 20% for groups of at least:</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <input type="text" id="t6-7" class="shiny-blue-input w-28 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> <span>people</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">8. Price for entry:</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <span>£</span><input type="text" id="t6-8" class="shiny-blue-input w-36 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">9. Special exhibition:</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <input type="text" id="t6-9" class="shiny-blue-input flex-1 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> <span>London</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 items-center">
+            <label class="font-bold">10. Date of visit:</label>
+            <div class="sm:col-span-2 flex items-center gap-2">
+              <input type="text" id="t6-10" class="shiny-blue-input w-32 px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> <span>July</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="feedback-task6" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(5)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task6" onclick="checkTask6()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(7)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 7: NAMES & NUMBERS (CHECKBOXES) ======================== -->
+    <section id="section-7" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 7 &bull; Names &amp; Numbers</span>
+        <span id="badge-task7" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Which Would You NOT Hear?</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        For each piece of information, check <strong>ALL</strong> option(s) that you would <strong>NOT</strong> hear in natural English. (Some questions have 2 answers!)
+      </p>
+
+      <div id="t7-items" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task7" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(6)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task7" onclick="checkTask7()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(8)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 8: HOW WOULD YOU SAY THIS? ======================== -->
+    <section id="section-8" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 8 &bull; Speaking / Writing</span>
+        <span id="badge-task8" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">How Would You Say This?</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Type how you would say each item aloud in natural English.
+      </p>
+
+      <div id="t8-items" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task8" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(7)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task8" onclick="checkTask8()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(9)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 9: PARAPHRASING PREP ======================== -->
+    <section id="section-9" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 9 &bull; Paraphrasing Prep</span>
+        <span id="badge-task9" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Predict the Paraphrases</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Before listening, write possible paraphrases for the key phrases below from the two multiple-choice questions.
+      </p>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 p-4 rounded-xl border border-slate-200 dark:border-slate-600 text-sm mb-5 space-y-2">
+        <p><strong>1.</strong> If James can’t <u>produce a document showing his booking</u>, what does he have to show to collect his ticket? (A) passport, (B) debit card, (C) smartphone</p>
+        <p><strong>2.</strong> The museum employee <u>most appreciates</u> the way the museum (A) is <u>designed</u>, (B) <u>talks about the city’s inhabitants</u>, (C) is <u>involved in fundraising for the local community</u>.</p>
+      </div>
+
+      <div id="t9-items" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task9" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(8)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task9" onclick="checkTask9()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(10)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 10: LISTENING MCQ (Audio3) ======================== -->
+    <section id="section-10" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 10 &bull; Listening MCQ</span>
+        <span id="badge-task10" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Multiple Choice (Audio3)</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Listen to the recording and choose the correct letter, <strong>A, B, or C</strong>.
+      </p>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-5">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio3 &ndash; Museum Employee</div>
+        <audio controls>
+          <source src="Audio3.mp3" type="audio/mpeg" />
+          <source src="Audio3.wav" type="audio/wav" />
+        </audio>
+      </div>
+
+      <div id="t10-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task10" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(9)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task10" onclick="checkTask10()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(11)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 11: TRANSCRIPT ANALYSIS (Audio3) ======================== -->
+    <section id="section-11" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 11 &bull; Transcript Analysis</span>
+        <span id="badge-task11" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Analyze the Transcript (Audio3)</h2>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-4">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio3 &ndash; Replay</div>
+        <audio controls>
+          <source src="Audio3.mp3" type="audio/mpeg" />
+          <source src="Audio3.wav" type="audio/wav" />
+        </audio>
+      </div>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 p-4 rounded-xl border border-slate-300 dark:border-slate-600 text-xs sm:text-sm leading-relaxed space-y-2 mb-5">
+        <p><strong>Museum employee:</strong> Your pre-printed ticket will be available to collect as soon as you arrive at the front desk.</p>
+        <p><strong>James:</strong> So, I should bring my passport, then, for proof of ID?</p>
+        <p><strong>Museum employee:</strong> People usually have a copy of their booking on their email, and they just show this on their smartphones and go straight through. But if, for some reason, you can’t get any internet connection here, you obviously can’t pull up your ticket details to show the museum assistant. But you’ll get your tickets fine, as long as you can produce the payment card you bought the tickets with. That’s the only ID we need to see.</p>
+        <p><strong>James:</strong> Great. Well, thanks for all your help today. Anything you’d recommend personally? What do you like most about the museum?</p>
+        <p><strong>Museum employee:</strong> One very important thing is that the museum here has formed some extremely worthwhile partnerships with a wide range of local charities. In London, like any capital city, there are a lot of social problems, and the museum’s help in reaching out to the world outside is greatly appreciated by so many. But what is so good for visitors – and is absolutely key for me – is that, as you walk through from one room to another, you always, always get a real sense of who has lived here over the years, and what sort of people they are, or have been. And that’s really easy to do, because the way the exhibition designers have connected each section to the next with a real sense of development and design. It just flows so well from one room to the next, better than any other museum I’ve been into, certainly.</p>
+        <p><strong>James:</strong> Wow. You really like it there, don’t you?</p>
+        <p><strong>Museum employee:</strong> Absolutely. Unless something dramatic happens, I should be working here for a long time.</p>
+      </div>
+
+      <div class="space-y-4">
+        <div>
+          <label class="block text-sm font-bold mb-1.5">1. Notes on the order in which the three multiple-choice options are mentioned:</label>
+          <textarea id="t11-1" rows="3" placeholder="Write your notes here..." class="shiny-blue-input w-full p-3 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm"></textarea>
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-1.5">2. The words in the audio that correspond to each option:</label>
+          <textarea id="t11-2" rows="3" placeholder="Write the matching words/phrases..." class="shiny-blue-input w-full p-3 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm"></textarea>
+        </div>
+      </div>
+
+      <div id="feedback-task11" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(10)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task11" onclick="checkTask11()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(12)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 12: CONDITIONALS CLAUSES ======================== -->
+    <section id="section-12" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 12 &bull; Grammar: Conditionals</span>
+        <span id="badge-task12" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Identify Condition vs. Result Clauses</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Divide each sentence into the <strong>Condition</strong> clause (needs to happen first) and the <strong>Result</strong> clause.
+      </p>
+
+      <div id="t12-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task12" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(11)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task12" onclick="checkTask12()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(13)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 13: FUTURE TIME WORDS ======================== -->
+    <section id="section-13" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 13 &bull; Grammar</span>
+        <span id="badge-task13" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Future Time Condition Words</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Type the future time word or phrase that indicates the condition in each sentence.
+      </p>
+
+      <div id="t13-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="mt-4">
+        <label class="block text-sm font-bold mb-1.5">Which of those words/phrases could be replaced by <em>'if'</em> with no change to meaning?</label>
+        <input type="text" id="t13-replace" placeholder="e.g., provided, as long as..." class="shiny-blue-input w-full px-3.5 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+      </div>
+
+      <div id="feedback-task13" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(12)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task13" onclick="checkTask13()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(14)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 14: GRAMMAR RULE ======================== -->
+    <section id="section-14" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 14 &bull; Grammar Rule</span>
+        <span id="badge-task14" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Complete the Conditional Rule</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Choose the correct option from each dropdown to complete the rule.
+      </p>
+
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 p-5 sm:p-6 rounded-xl border border-slate-300 dark:border-slate-600 text-base sm:text-lg leading-loose">
+        Future time conditionals follow the same structure as the
+        <select id="t14-1" class="shiny-blue-input px-3 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white font-semibold">
+          <option value="">-- select --</option>
+          <option value="first">first</option>
+          <option value="second">second</option>
+        </select>
+        conditional:<br />
+        <strong>If +</strong>
+        <select id="t14-2" class="shiny-blue-input px-3 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white font-semibold">
+          <option value="">-- select --</option>
+          <option value="present">present</option>
+          <option value="past">past</option>
+        </select>
+        <strong>simple, ... / ...</strong>
+        <select id="t14-3" class="shiny-blue-input px-3 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white font-semibold">
+          <option value="">-- select --</option>
+          <option value="will">will</option>
+          <option value="would">would</option>
+        </select>
+        <strong>+</strong>
+        <select id="t14-4" class="shiny-blue-input px-3 py-1 mx-1 bg-white dark:bg-steelers-black text-steelers-black dark:text-white font-semibold">
+          <option value="">-- select --</option>
+          <option value="to infinitive">'to' infinitive</option>
+          <option value="bare infinitive">bare infinitive</option>
+        </select>.
+      </div>
+
+      <div id="feedback-task14" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(13)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task14" onclick="checkTask14()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(15)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 15: TOUR GUIDE SENTENCES ======================== -->
+    <section id="section-15" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 15 &bull; Writing / Speaking</span>
+        <span id="badge-task15" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Be the Tour Guide!</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-5">
+        Imagine you are a tour guide taking tourists to a museum. Complete each statement with a realistic ending.
+      </p>
+
+      <div id="t15-items" class="space-y-4">
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task15" class="hidden mt-5 p-4 rounded-xl bg-sky-50 dark:bg-sky-900/30 border border-sky-400 text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(14)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task15" onclick="checkTask15()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="goToSection(16)" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          Next <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== TASK 16: FINAL LISTENING (Audio4) ======================== -->
+    <section id="section-16" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-xl border-2 border-steelers-gold/40 p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="bg-steelers-gold text-steelers-black font-display font-bold uppercase text-xs px-3 py-1 rounded-full">Task 16 &bull; Final Listening Test</span>
+        <span id="badge-task16" class="text-xs font-bold px-3 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Not Checked</span>
+      </div>
+      <h2 class="font-display text-2xl font-bold uppercase text-steelers-black dark:text-white mb-2">Final Listening Practice (Audio4)</h2>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mb-4">
+        Listen and answer Questions 1–9. For Questions 1–6, write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong>.
+      </p>
+
+      <div class="bg-steelers-black p-3 rounded-xl border border-steelers-gold mb-5">
+        <div class="text-xs font-bold text-steelers-gold uppercase mb-2"><i class="fa-solid fa-volume-high mr-1"></i> Audio4 &ndash; Removals Service Booking</div>
+        <audio controls>
+          <source src="Audio4.mp3" type="audio/mpeg" />
+          <source src="Audio4.wav" type="audio/wav" />
+        </audio>
+      </div>
+
+      <!-- Questions 1-6 Notes -->
+      <div class="bg-slate-50 dark:bg-steelers-slate/70 rounded-xl border border-slate-300 dark:border-slate-600 p-4 sm:p-6 space-y-3 text-sm sm:text-base mb-6">
+        <h3 class="font-display font-bold text-amber-700 dark:text-steelers-gold uppercase">Questions 1–6</h3>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">Name:</span> Mr
+          <input type="text" id="t16-1" class="shiny-blue-input flex-1 min-w-[180px] px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">Current address:</span> 4 West Cottages, Humblington, Devon,
+          <input type="text" id="t16-2" class="shiny-blue-input w-40 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+        </div>
+        <p class="text-slate-600 dark:text-slate-300"><strong>Destination address:</strong> 8b Greenend Road, E19 4RR &nbsp;|&nbsp; <strong>Date of move:</strong> 30 August</p>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">3. Time booked:</span>
+          <input type="text" id="t16-3" class="shiny-blue-input w-48 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">4. Insurance cover:</span> £
+          <input type="text" id="t16-4" class="shiny-blue-input w-44 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+        </div>
+        <p class="text-slate-600 dark:text-slate-300"><strong>Total cost for service:</strong> around £2,000</p>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">5. Telephone:</span> (07238)
+          <input type="text" id="t16-5" class="shiny-blue-input w-44 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" />
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold w-44">6. Website:</span> www.
+          <input type="text" id="t16-6" class="shiny-blue-input w-44 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white" /> .co.uk
+        </div>
+      </div>
+
+      <!-- Questions 7-9 MCQ -->
+      <div id="t16-mcq" class="space-y-4">
+        <h3 class="font-display font-bold text-amber-700 dark:text-steelers-gold uppercase">Questions 7–9</h3>
+        <!-- Populated by JS -->
+      </div>
+
+      <div id="feedback-task16" class="hidden mt-5 p-4 rounded-xl bg-slate-100 dark:bg-steelers-black border border-steelers-gold text-sm"></div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-200 dark:border-slate-700">
+        <button type="button" onclick="goToSection(15)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-5 py-2.5 rounded-xl transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-arrow-left"></i> Previous
+        </button>
+        <button type="button" id="btn-check-task16" onclick="checkTask16()" class="bg-sky-500 hover:bg-sky-600 text-white font-bold px-5 py-2.5 rounded-xl shadow transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-check-double"></i> Check Answers
+        </button>
+        <button type="button" onclick="openResultsView()" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-6 py-2.5 rounded-xl shadow-lg transition flex items-center gap-2 text-sm">
+          <i class="fa-solid fa-trophy"></i> Submit &amp; View Results
+        </button>
+      </div>
+    </section>
+
+    <!-- ======================== RESULTS DASHBOARD ======================== -->
+    <section id="section-results" class="section-card bg-white dark:bg-steelers-charcoal rounded-2xl shadow-2xl border-4 border-steelers-gold p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b-2 border-steelers-gold pb-4 mb-6">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold uppercase text-steelers-black dark:text-steelers-gold">
+            <i class="fa-solid fa-trophy mr-2"></i>Unit 1 Listening Results Report
+          </h2>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">
+            Mr. Rocha’s English Class &bull; IELTS 3 Unit 1 Listening
+          </p>
+        </div>
+        <div class="flex gap-2 no-print">
+          <button type="button" onclick="window.print()" class="bg-steelers-gold hover:bg-steelers-goldHover text-steelers-black font-bold px-4 py-2.5 rounded-xl shadow flex items-center gap-2 text-sm">
+            <i class="fa-solid fa-print"></i> Print Results
+          </button>
+          <button type="button" onclick="goToSection(0)" class="bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-steelers-black dark:text-white font-bold px-4 py-2.5 rounded-xl text-sm">
+            Back to Intro
+          </button>
+        </div>
+      </div>
+
+      <!-- Student Meta -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+        <div class="print-card bg-slate-50 dark:bg-steelers-black p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+          <div class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400">Student Name</div>
+          <div id="res-name" class="text-lg font-bold mt-1 text-steelers-black dark:text-white">—</div>
+        </div>
+        <div class="print-card bg-slate-50 dark:bg-steelers-black p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+          <div class="text-xs font-bold uppercase text-slate-500 dark:text-slate-400">Date</div>
+          <div id="res-date" class="text-lg font-bold mt-1 text-steelers-black dark:text-white">—</div>
+        </div>
+        <div class="print-card bg-steelers-black text-white p-4 rounded-xl border-2 border-steelers-gold">
+          <div class="text-xs font-bold uppercase text-steelers-gold">Overall Score</div>
+          <div id="res-score" class="text-2xl font-display font-bold mt-0.5 text-white">0 / 0 (0%)</div>
+        </div>
+      </div>
+
+      <!-- Overall Feedback Banner -->
+      <div id="res-feedback-banner" class="print-card mb-6 p-4 rounded-xl bg-gradient-to-r from-amber-500/20 via-yellow-500/10 to-sky-500/20 border-l-4 border-steelers-gold text-sm sm:text-base font-medium"></div>
+
+      <!-- Colorful Charts Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+        <div class="print-card bg-slate-50 dark:bg-steelers-black p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+          <h3 class="font-display font-bold text-base uppercase mb-3 text-steelers-black dark:text-steelers-gold">Score Distribution</h3>
+          <div class="relative h-64 flex items-center justify-center">
+            <canvas id="doughnutChart"></canvas>
+          </div>
+        </div>
+        <div class="print-card bg-slate-50 dark:bg-steelers-black p-4 rounded-xl border border-slate-200 dark:border-slate-700">
+          <h3 class="font-display font-bold text-base uppercase mb-3 text-steelers-black dark:text-steelers-gold">Performance by Graded Task (%)</h3>
+          <div class="relative h-64">
+            <canvas id="barChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Task Breakdown Table -->
+      <div class="print-card bg-slate-50 dark:bg-steelers-black p-4 rounded-xl border border-slate-200 dark:border-slate-700 mb-6 overflow-x-auto">
+        <h3 class="font-display font-bold text-base uppercase mb-3 text-steelers-black dark:text-steelers-gold">Activity-by-Activity Breakdown</h3>
+        <table class="w-full text-sm text-left border-collapse">
+          <thead>
+            <tr class="border-b-2 border-steelers-gold text-xs uppercase text-slate-500 dark:text-slate-400">
+              <th class="py-2 pr-3">Task</th>
+              <th class="py-2 pr-3">Skill</th>
+              <th class="py-2 pr-3">Status</th>
+              <th class="py-2 pr-3">Score</th>
+              <th class="py-2 w-40">Progress</th>
+            </tr>
+          </thead>
+          <tbody id="res-table-body" class="divide-y divide-slate-200 dark:divide-slate-700">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 8 Specific Personalized Recommendations -->
+      <div class="print-card bg-steelers-black text-white p-5 rounded-xl border-2 border-steelers-gold">
+        <h3 class="font-display text-xl font-bold uppercase text-steelers-gold mb-3">
+          <i class="fa-solid fa-lightbulb mr-2"></i>8 Specific Recommendations For You
+        </h3>
+        <div id="res-recommendations" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // ===================== STATE =====================
+    const TOTAL_SECTIONS = 17; // 0 (Intro) .. 16 (Task 16)
+    let currentSection = 0;
+
+    // Task state: { checked: bool, score: number, max: number, label: string, skill: string, graded: bool }
+    const taskState = {
+      1:  { checked: false, score: 0, max: 1, label: 'Task 1: Dream City', skill: 'Speaking/Discussion', graded: false },
+      2:  { checked: false, score: 0, max: 7, label: 'Task 2: Odd One Out', skill: 'Vocabulary', graded: true },
+      3:  { checked: false, score: 0, max: 1, label: 'Task 3: Prediction', skill: 'Prediction', graded: false },
+      4:  { checked: false, score: 0, max: 5, label: 'Task 4: Gap Fill (Audio1)', skill: 'Listening', graded: true },
+      5:  { checked: false, score: 0, max: 1, label: 'Task 5: Paraphrasing', skill: 'Listening/Paraphrasing', graded: false },
+      6:  { checked: false, score: 0, max: 10, label: 'Task 6: Booking Form (Audio2)', skill: 'Form Completion', graded: true },
+      7:  { checked: false, score: 0, max: 8, label: 'Task 7: Names & Numbers', skill: 'Names/Numbers', graded: true },
+      8:  { checked: false, score: 0, max: 1, label: 'Task 8: Say It Aloud', skill: 'Speaking', graded: false },
+      9:  { checked: false, score: 0, max: 1, label: 'Task 9: Paraphrase Prep', skill: 'Paraphrasing', graded: false },
+      10: { checked: false, score: 0, max: 2, label: 'Task 10: Listening MCQ (Audio3)', skill: 'Listening MCQ', graded: true },
+      11: { checked: false, score: 0, max: 1, label: 'Task 11: Transcript Notes', skill: 'Analysis', graded: false },
+      12: { checked: false, score: 0, max: 1, label: 'Task 12: Clauses', skill: 'Grammar', graded: false },
+      13: { checked: false, score: 0, max: 4, label: 'Task 13: Time Words', skill: 'Grammar', graded: true },
+      14: { checked: false, score: 0, max: 4, label: 'Task 14: Conditional Rule', skill: 'Grammar', graded: true },
+      15: { checked: false, score: 0, max: 1, label: 'Task 15: Tour Guide', skill: 'Writing/Grammar', graded: false },
+      16: { checked: false, score: 0, max: 9, label: 'Task 16: Final Listening (Audio4)', skill: 'Listening Test', graded: true },
+    };
+
+    let doughnutChartInstance = null;
+    let barChartInstance = null;
+
+    // ===================== UTILITIES =====================
+    function showToast(msg, icon = 'fa-circle-info') {
+      const box = document.getElementById('toastBanner');
+      document.getElementById('toastMsg').textContent = msg;
+      document.getElementById('toastIcon').className = `fa-solid ${icon} text-steelers-gold text-lg mt-0.5`;
+      box.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => box.classList.add('hidden'), 3200);
+    }
+
+    function normalize(str) {
+      return (str || '').trim().toLowerCase().replace(/\s+/g, ' ');
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      document.getElementById('themeIcon').className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+      document.getElementById('themeText').textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      if (document.getElementById('section-results').classList.contains('active')) {
+        renderCharts();
+      }
+    }
+
+    function goToSection(idx) {
+      document.querySelectorAll('.section-card').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(`section-${idx}`);
+      if (target) target.classList.add('active');
+      currentSection = idx;
+      updateProgressUI();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openResultsView() {
+      document.querySelectorAll('.section-card').forEach(el => el.classList.remove('active'));
+      document.getElementById('section-results').classList.add('active');
+      buildResultsDashboard();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function updateProgressUI() {
+      const checkedCount = Object.values(taskState).filter(t => t.checked).length;
+      const pct = Math.round(((currentSection + 1) / TOTAL_SECTIONS) * 100);
+      document.getElementById('progressBarFill').style.width = pct + '%';
+      document.getElementById('progressLabel').textContent =
+        currentSection === 0 ? `Introduction • Step 1 of ${TOTAL_SECTIONS}` : `Task ${currentSection} • Step ${currentSection + 1} of ${TOTAL_SECTIONS}`;
+      document.getElementById('checkedCountLabel').textContent = `${checkedCount} / 16 Tasks Checked`;
+
+      // Update quick-jump pills
+      const container = document.getElementById('quickNavPills');
+      container.innerHTML = '';
+      for (let i = 0; i < TOTAL_SECTIONS; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isActive = i === currentSection;
+        const isChecked = i > 0 && taskState[i].checked;
+        btn.className = `px-2.5 py-1 rounded-full text-xs font-bold shrink-0 transition border ${
+          isActive
+            ? 'bg-steelers-gold text-steelers-black border-white'
+            : isChecked
+            ? 'bg-emerald-600 text-white border-emerald-400'
+            : 'bg-slate-800 text-slate-300 border-slate-600 hover:bg-slate-700'
+        }`;
+        btn.textContent = i === 0 ? 'Intro' : `T${i}`;
+        btn.onclick = () => goToSection(i);
+        container.appendChild(btn);
+      }
+    }
+
+    function lockSection(taskNum, badgeText = 'Checked') {
+      const sec = document.getElementById(`section-${taskNum}`);
+      sec.querySelectorAll('input, textarea, select').forEach(el => (el.disabled = true));
+      const checkBtn = document.getElementById(`btn-check-task${taskNum}`);
+      if (checkBtn) {
+        checkBtn.disabled = true;
+        checkBtn.className = 'bg-slate-400 dark:bg-slate-600 text-white font-bold px-5 py-2.5 rounded-xl cursor-not-allowed flex items-center gap-2 text-sm opacity-80';
+        checkBtn.innerHTML = '<i class="fa-solid fa-lock"></i> Locked';
+      }
+      const badge = document.getElementById(`badge-task${taskNum}`);
+      if (badge) {
+        badge.textContent = badgeText;
+        badge.className = 'text-xs font-bold px-3 py-1 rounded-full bg-emerald-600 text-white';
+      }
+      taskState[taskNum].checked = true;
+      updateProgressUI();
+    }
+
+    // ===================== RENDER DYNAMIC TASKS =====================
+    function initTasks() {
+      // Set today's date as default
+      const dateInput = document.getElementById('studentDate');
+      if (dateInput && !dateInput.value) {
+        dateInput.value = new Date().toISOString().split('T')[0];
+      }
+
+      // Task 1
+      const t1Pairs = [
+        ['A visit to a museum', 'A stroll through the park'],
+        ['A city tour', 'A sports event'],
+        ['An evening at a restaurant', 'An evening at the theatre'],
+        ['A day wandering around the shops', 'Exploring the backstreets'],
+        ['Seeing the city by day', 'Seeing the city at night'],
+      ];
+      document.getElementById('t1-items').innerHTML = t1Pairs.map((pair, i) => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="flex flex-wrap gap-4 mb-2 text-sm font-semibold">
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="t1-q${i}" value="A" class="w-4 h-4 accent-amber-500" /> ${pair[0]}</label>
+            <span class="text-amber-600 dark:text-steelers-gold font-bold">OR</span>
+            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="t1-q${i}" value="B" class="w-4 h-4 accent-amber-500" /> ${pair[1]}</label>
+          </div>
+          <textarea id="t1-why-${i}" rows="2" placeholder="Why would you prefer this option?" class="shiny-blue-input w-full p-2.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm"></textarea>
+        </div>
+      `).join('');
+
+      // Task 2
+      const t2Data = [
+        { num: 1, opts: ['book', 'select', 'reserve'] },
+        { num: 2, opts: ['discount', 'reduction', 'bargain'] },
+        { num: 3, opts: ['curator', 'presenter', 'guide', 'No synonyms'] },
+        { num: 4, opts: ['visitors', 'explorers', 'guests'] },
+        { num: 5, opts: ['guard room', 'front desk', 'main entrance'] },
+        { num: 6, opts: ['explore', 'navigate', 'wander around'] },
+        { num: 7, opts: ['pick us up', 'collect us', 'let us on'] },
+      ];
+      document.getElementById('t2-items').innerHTML = t2Data.map(item => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600 grid grid-cols-1 md:grid-cols-3 gap-3 items-center">
+          <div>
+            <label class="block text-xs font-bold uppercase text-amber-700 dark:text-steelers-gold mb-1">Group (${item.num}) Odd One Out:</label>
+            <select id="t2-sel-${item.num}" class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm">
+              <option value="">-- Choose --</option>
+              ${item.opts.map(o => `<option value="${o}">${o}</option>`).join('')}
+            </select>
+          </div>
+          <div class="md:col-span-2">
+            <label class="block text-xs font-bold uppercase text-slate-500 dark:text-slate-400 mb-1">How does it differ?</label>
+            <input type="text" id="t2-exp-${item.num}" placeholder="Brief explanation..." class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+          </div>
+        </div>
+      `).join('');
+
+      // Task 5
+      const t5Phrases = [
+        "1. 'thrilling journey from ancient times in the city to modern-day life and beyond'",
+        "2. 'how prehistoric humans used to live'",
+        "3. 'when London was just open countryside'",
+        "4. 'surrounded by fascinating exhibits - images, photos, maps and all kinds of objects from years gone by'",
+        "5. 'you will be transported into the final era - the 22nd century, to be precise'",
+      ];
+      document.getElementById('t5-items').innerHTML = t5Phrases.map((p, i) => `
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="text-sm font-semibold mb-2">${p}</div>
+          <input type="text" id="t5-${i+1}" placeholder="Type the guide's paraphrased words..." class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        </div>
+      `).join('');
+
+      // Task 7
+      const t7Data = [
+        { q: '1. 410266 (telephone)', opts: [['A','four, one, oh, two, double six'], ['B','four, one, zero, two, two sixes'], ['C','four, one, zero, two, six, six']] },
+        { q: '2. 18th century (period)', opts: [['A','eighteen century'], ['B','the eighteenth century'], ['C','century eighteen']] },
+        { q: '3. 2012 (year)', opts: [['A','two zero twelve'], ['B','two thousand and twelve'], ['C','twenty twelve']] },
+        { q: '4. 20/7/76 (date)', opts: [['A','July the twentieth, nineteen seventy-six'], ['B','twenty, seven, seventy-six'], ['C','twentieth of seven of seventy-six']] },
+        { q: '5. Baker-Jones (name)', opts: [['A','B-A-K-E-R, hyphen, J-O-N-E-S'], ['B','B-A-K-E-R, line, J-O-N-E-S'], ['C','B-A-K-E-R, dash, J-O-N-E-S']] },
+        { q: '6. £5.40 (price)', opts: [['A','five pounds forty pence'], ['B','five forty'], ['C','five forty pence']] },
+        { q: '7. museuminfo@history.org', opts: [['A','museuminfo (one word) at history point org'], ['B','museum info (one word) at history full stop org'], ['C','museuminfo (one word) at history dot org']] },
+        { q: '8. 09.00', opts: [['A','nine A-M'], ['B','oh-nine A-M'], ['C','nine in the morning']] },
+      ];
+      document.getElementById('t7-items').innerHTML = t7Data.map((item, idx) => `
+        <div id="t7-card-${idx+1}" class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="font-bold text-sm text-amber-700 dark:text-steelers-gold mb-2">${item.q}</div>
+          <div class="space-y-1.5 text-sm">
+            ${item.opts.map(([val, txt]) => `
+              <label class="flex items-start gap-2 cursor-pointer">
+                <input type="checkbox" name="t7-q${idx+1}" value="${val}" class="mt-1 w-4 h-4 accent-sky-500" />
+                <span><strong>${val})</strong> ${txt}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      // Task 8
+      const t8Data = [
+        ['Telephone Number', '662 005 005'],
+        ['Period', '21st Century'],
+        ['Year', '1978'],
+        ['Date', '31/10/80'],
+        ['Name', 'Smith-Peters'],
+        ['Price', '£12.99'],
+        ['Email', 'citybreaks@travel.com'],
+        ['Time', '16.00'],
+      ];
+      document.getElementById('t8-items').innerHTML = t8Data.map(([label, val], i) => `
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="text-xs font-bold uppercase text-amber-700 dark:text-steelers-gold">${label}</div>
+          <div class="font-mono font-bold text-base mb-2">${val}</div>
+          <input type="text" id="t8-${i+1}" placeholder="How would you say it?" class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        </div>
+      `).join('');
+
+      // Task 9
+      const t9Terms = [
+        'produce a document showing his booking',
+        'passport',
+        'debit card',
+        'smartphone',
+        'most appreciates',
+        'designed',
+        'talks about the city’s inhabitants',
+        'involved in fundraising for the local community',
+      ];
+      document.getElementById('t9-items').innerHTML = t9Terms.map((term, i) => `
+        <div>
+          <label class="block text-xs font-bold text-amber-700 dark:text-steelers-gold mb-1">${i+1}. ${term}</label>
+          <input type="text" id="t9-${i+1}" placeholder="Possible paraphrase..." class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        </div>
+      `).join('');
+
+      // Task 10
+      const t10Data = [
+        {
+          q: '1. If James can’t produce a document showing his booking, what does he have to show to collect his ticket?',
+          opts: [['A', 'his passport'], ['B', 'his debit card'], ['C', 'his smartphone']]
+        },
+        {
+          q: '2. The museum employee most appreciates the way the museum',
+          opts: [['A', 'is designed.'], ['B', 'talks about the city’s inhabitants.'], ['C', 'is involved in fundraising for the local community.']]
+        }
+      ];
+      document.getElementById('t10-items').innerHTML = t10Data.map((item, idx) => `
+        <div id="t10-card-${idx+1}" class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="font-bold text-sm sm:text-base mb-2">${item.q}</div>
+          <div class="space-y-1.5 text-sm">
+            ${item.opts.map(([val, txt]) => `
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="radio" name="t10-q${idx+1}" value="${val}" class="w-4 h-4 accent-amber-500" />
+                <span><strong>${val})</strong> ${txt}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      // Task 12
+      const t12Sentences = [
+        "1. I'll book tickets for that as well today, provided there is something special that I'm particularly interested in.",
+        "2. You'll get your tickets fine, as long as you can produce the payment card you bought the tickets with.",
+        "3. Once we leave the part of the exhibition called 'Contemporary London', we will move into the 22nd century.",
+        "4. Unless something dramatic happens, I should be working here for a long time.",
+      ];
+      document.getElementById('t12-items').innerHTML = t12Sentences.map((s, i) => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600 space-y-2">
+          <div class="font-semibold text-sm">${s}</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold uppercase text-amber-700 dark:text-steelers-gold mb-1">Condition Clause</label>
+              <input type="text" id="t12-c-${i+1}" placeholder="Which part must happen first?" class="shiny-blue-input w-full px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-sky-600 dark:text-sky-400 mb-1">Result Clause</label>
+              <input type="text" id="t12-r-${i+1}" placeholder="What is the result?" class="shiny-blue-input w-full px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Task 13
+      document.getElementById('t13-items').innerHTML = t12Sentences.map((s, i) => `
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span class="text-sm flex-1">${s}</span>
+          <input type="text" id="t13-${i+1}" placeholder="condition word..." class="shiny-blue-input sm:w-44 px-3 py-1.5 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm shrink-0" />
+        </div>
+      `).join('');
+
+      // Task 15
+      const t15Stems = [
+        '1. You can get a discounted ticket as long as',
+        '2. Once everybody has bought their ticket,',
+        '3. You won’t get lost provided',
+        '4. Now everybody is free to explore the museum. You can go wherever you like as long as',
+        '5. Your bus back to the hotel will depart as soon as',
+        '6. Do not touch or take photos of the exhibits unless',
+      ];
+      document.getElementById('t15-items').innerHTML = t15Stems.map((stem, i) => `
+        <div>
+          <label class="block text-sm font-semibold mb-1">${stem} ...</label>
+          <input type="text" id="t15-${i+1}" placeholder="Complete the sentence..." class="shiny-blue-input w-full px-3 py-2 bg-white dark:bg-steelers-black text-steelers-black dark:text-white text-sm" />
+        </div>
+      `).join('');
+
+      // Task 16 MCQ
+      const t16Mcq = [
+        { num: 7, q: '7. The removals package that the man chooses is', opts: [['A', 'Premium.'], ['B', 'Silver.'], ['C', 'Economy.']] },
+        { num: 8, q: '8. The woman believes that the best thing about We-Move-U is that they', opts: [['A', 'cost less than people expect.'], ['B', 'are very efficient.'], ['C', 'provide excellent service to their clients.']] },
+        { num: 9, q: '9. After the man makes a booking, there will be', opts: [['A', 'no more charges.'], ['B', 'a 10% charge when the move is completed.'], ['C', 'a charge if the man changes the day of his move.']] },
+      ];
+      document.getElementById('t16-mcq').innerHTML += t16Mcq.map(item => `
+        <div id="t16-card-${item.num}" class="p-4 rounded-xl bg-slate-50 dark:bg-steelers-slate/70 border border-slate-200 dark:border-slate-600">
+          <div class="font-bold text-sm sm:text-base mb-2">${item.q}</div>
+          <div class="space-y-1.5 text-sm">
+            ${item.opts.map(([val, txt]) => `
+              <label class="flex items-center gap-2 cursor-pointer">
+                <input type="radio" name="t16-q${item.num}" value="${val}" class="w-4 h-4 accent-amber-500" />
+                <span><strong>${val})</strong> ${txt}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      updateProgressUI();
+    }
+
+    // ===================== CHECK FUNCTIONS =====================
+    function checkTask1() {
+      taskState[1].score = 1;
+      const fb = document.getElementById('feedback-task1');
+      fb.innerHTML = '<strong>Great discussion!</strong> There are no single right or wrong answers for Task 1. Make sure you gave clear reasons for each preference with your partner.';
+      fb.classList.remove('hidden');
+      lockSection(1, 'Completed');
+      showToast('Task 1 recorded and locked!', 'fa-circle-check');
+    }
+
+    function checkTask2() {
+      const key = { 1: 'select', 2: 'bargain', 3: 'No synonyms', 4: 'explorers', 5: 'guard room', 6: 'navigate', 7: 'let us on' };
+      const notes = [
+        '1. <strong>select</strong> (book & reserve are synonyms; select means to choose/decide.)',
+        '2. <strong>bargain</strong> (discount & reduction are synonyms; bargain means a very favourable price.)',
+        '3. <strong>No synonyms</strong> (curator organises exhibits; presenter hosts TV/radio; guide shows tourists around.)',
+        '4. <strong>explorers</strong> (visitors & guests are synonyms; explorers travel to unknown places.)',
+        '5. <strong>guard room</strong> (front desk & main entrance are synonyms here.)',
+        '6. <strong>navigate</strong> (explore & wander around are synonyms; navigate means direct a vehicle/ship.)',
+        '7. <strong>let us on</strong> (pick us up & collect us are synonyms; let us on means allow to board.)',
+      ];
+      let score = 0;
+      for (let i = 1; i <= 7; i++) {
+        const sel = document.getElementById(`t2-sel-${i}`);
+        if (sel.value === key[i]) {
+          score++;
+          sel.classList.add('answer-correct');
+        } else {
+          sel.classList.add('answer-incorrect');
+        }
+      }
+      taskState[2].score = score;
+      const fb = document.getElementById('feedback-task2');
+      fb.innerHTML = `<div class="font-bold mb-2">Score: ${score} / 7</div><ul class="space-y-1 text-xs sm:text-sm">${notes.map(n => `<li>${n}</li>`).join('')}</ul>`;
+      fb.classList.remove('hidden');
+      lockSection(2, `${score}/7`);
+      showToast(`Task 2 checked: ${score}/7`, 'fa-check-double');
+    }
+
+    function checkTask3() {
+      taskState[3].score = 1;
+      const fb = document.getElementById('feedback-task3');
+      fb.innerHTML = `<strong>Suggested word types &amp; answers:</strong><br/>
+        1. adjective (earliest, ancient, prehistoric)<br/>
+        2. adjective (ancient, prehistoric, early)<br/>
+        3. plural/collective noun (treasure, objects, items, scenes, displays)<br/>
+        4. adjective/noun (present day, contemporary, current day)<br/>
+        5. ordinal number/adjective (22nd, twenty-second, next, forthcoming)`;
+      fb.classList.remove('hidden');
+      lockSection(3, 'Completed');
+      showToast('Task 3 suggestions revealed & locked!', 'fa-lightbulb');
+    }
+
+    function checkTask4() {
+      const key = {
+        1: ['ancient'],
+        2: ['prehistoric'],
+        3: ['objects'],
+        4: ['contemporary'],
+        5: ['22nd', 'twenty-second', 'twenty second'],
+      };
+      let score = 0;
+      for (let i = 1; i <= 5; i++) {
+        const el = document.getElementById(`t4-${i}`);
+        const val = normalize(el.value);
+        if (key[i].includes(val)) {
+          score++;
+          el.classList.add('answer-correct');
+        } else {
+          el.classList.add('answer-incorrect');
+        }
+      }
+      taskState[4].score = score;
+      const fb = document.getElementById('feedback-task4');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 5</div>
+        <p><strong>Answer Key:</strong> 1. ancient &bull; 2. prehistoric &bull; 3. objects &bull; 4. Contemporary &bull; 5. 22nd / twenty-second</p>`;
+      fb.classList.remove('hidden');
+      lockSection(4, `${score}/5`);
+      showToast(`Task 4 checked: ${score}/5`, 'fa-check-double');
+    }
+
+    function checkTask5() {
+      taskState[5].score = 1;
+      const fb = document.getElementById('feedback-task5');
+      fb.innerHTML = `<strong>Suggested Paraphrases from the Script:</strong><ul class="list-disc pl-5 mt-1 space-y-1">
+        <li>1. exciting visit, which … traces the history of this vast and ever-changing city</li>
+        <li>2. life from the point of view of prehistoric men, women and children</li>
+        <li>3. when all this around us was fields</li>
+        <li>4. take in the fascinating pieces of history</li>
+        <li>5. we’ll move away from our present, here in the 21st century and head off into the 22nd</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(5, 'Completed');
+      showToast('Task 5 checked & locked!', 'fa-circle-check');
+    }
+
+    function checkTask6() {
+      const key = {
+        1: ['james graeme'],
+        2: ['16 mount hill'],
+        3: ['e15 2tp', 'e152tp'],
+        4: ['770 464', '770464'],
+        5: ['15', 'fifteen', '15%'],
+        6: ['15', 'fifteen', '15%'],
+        7: ['4', 'four'],
+        8: ['4.25', '£4.25'],
+        9: ['underground'],
+        10: ['12', '12th', 'twelfth'],
+      };
+      let score = 0;
+      for (let i = 1; i <= 10; i++) {
+        const el = document.getElementById(`t6-${i}`);
+        const val = normalize(el.value);
+        if (key[i].includes(val)) {
+          score++;
+          el.classList.add('answer-correct');
+        } else {
+          el.classList.add('answer-incorrect');
+        }
+      }
+      taskState[6].score = score;
+      const fb = document.getElementById('feedback-task6');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 10</div>
+        <p class="text-xs sm:text-sm"><strong>Key:</strong> 1. James Graeme | 2. 16 Mount Hill | 3. E15 2TP | 4. 770 464 | 5. 15 | 6. 15 | 7. 4 | 8. 4.25 | 9. Underground | 10. 12 / 12th / twelfth</p>`;
+      fb.classList.remove('hidden');
+      lockSection(6, `${score}/10`);
+      showToast(`Task 6 checked: ${score}/10`, 'fa-check-double');
+    }
+
+    function checkTask7() {
+      const key = {
+        1: ['B'],
+        2: ['A', 'C'],
+        3: ['A'],
+        4: ['C'],
+        5: ['B'],
+        6: ['C'],
+        7: ['A', 'B'],
+        8: ['B'],
+      };
+      let score = 0;
+      for (let i = 1; i <= 8; i++) {
+        const checked = Array.from(document.querySelectorAll(`input[name="t7-q${i}"]:checked`)).map(c => c.value).sort();
+        const correct = [...key[i]].sort();
+        const card = document.getElementById(`t7-card-${i}`);
+        if (JSON.stringify(checked) === JSON.stringify(correct)) {
+          score++;
+          card.classList.add('answer-correct');
+        } else {
+          card.classList.add('answer-incorrect');
+        }
+      }
+      taskState[7].score = score;
+      const fb = document.getElementById('feedback-task7');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 8</div>
+        <p><strong>Answer Key:</strong> 1. B | 2. A, C | 3. A | 4. C | 5. B | 6. C | 7. A, B | 8. B</p>`;
+      fb.classList.remove('hidden');
+      lockSection(7, `${score}/8`);
+      showToast(`Task 7 checked: ${score}/8`, 'fa-check-double');
+    }
+
+    function checkTask8() {
+      taskState[8].score = 1;
+      const fb = document.getElementById('feedback-task8');
+      fb.innerHTML = `<strong>Model Spoken Answers:</strong><ul class="list-disc pl-5 mt-1 space-y-0.5 text-xs sm:text-sm">
+        <li>662 005 005: double six two, double oh five, double oh five</li>
+        <li>21st Century: the twenty-first century</li>
+        <li>1978: nineteen seventy-eight</li>
+        <li>31/10/80: the thirty-first of October, nineteen eighty</li>
+        <li>Smith-Peters: Smith hyphen/dash Peters</li>
+        <li>£12.99: twelve pounds ninety-nine / twelve ninety-nine</li>
+        <li>citybreaks@travel.com: citybreaks at travel dot com</li>
+        <li>16.00: sixteen hundred hours / four pm / four o'clock in the afternoon</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(8, 'Completed');
+      showToast('Task 8 models shown & locked!', 'fa-circle-check');
+    }
+
+    function checkTask9() {
+      taskState[9].score = 1;
+      const fb = document.getElementById('feedback-task9');
+      fb.innerHTML = `<strong>Suggested Paraphrases:</strong><ul class="list-disc pl-5 mt-1 space-y-0.5 text-xs sm:text-sm">
+        <li>produce a document showing his booking &rarr; show booking reference, provide a reservation printout</li>
+        <li>passport &rarr; identification document, ID</li>
+        <li>debit card &rarr; bank card, payment card</li>
+        <li>smartphone &rarr; phone, mobile phone</li>
+        <li>most appreciates &rarr; likes the most/best, thinks is key</li>
+        <li>designed &rarr; structured, connected, linked, built</li>
+        <li>talks about the city’s inhabitants &rarr; shows the life of city dwellers / citizens / local people</li>
+        <li>fundraising for the local community &rarr; local charity work, raises money for local causes</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(9, 'Completed');
+      showToast('Task 9 checked & locked!', 'fa-circle-check');
+    }
+
+    function checkTask10() {
+      const key = { 1: 'B', 2: 'B' };
+      let score = 0;
+      for (let i = 1; i <= 2; i++) {
+        const sel = document.querySelector(`input[name="t10-q${i}"]:checked`);
+        const card = document.getElementById(`t10-card-${i}`);
+        if (sel && sel.value === key[i]) {
+          score++;
+          card.classList.add('answer-correct');
+        } else {
+          card.classList.add('answer-incorrect');
+        }
+      }
+      taskState[10].score = score;
+      const fb = document.getElementById('feedback-task10');
+      fb.innerHTML = `<div class="font-bold">Score: ${score} / 2</div><p><strong>Answer Key:</strong> 1. B (his debit/payment card) &bull; 2. B (talks about the city’s inhabitants)</p>`;
+      fb.classList.remove('hidden');
+      lockSection(10, `${score}/2`);
+      showToast(`Task 10 checked: ${score}/2`, 'fa-check-double');
+    }
+
+    function checkTask11() {
+      taskState[11].score = 1;
+      const fb = document.getElementById('feedback-task11');
+      fb.innerHTML = `<strong>Sample Analysis:</strong><ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm">
+        <li>Q1 order: A (passport) &rarr; C (smartphone/email) &rarr; B (payment card)</li>
+        <li>Q2 order: C (local charities) &rarr; B (who has lived here / what sort of people) &rarr; A (connected each section / development and design)</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(11, 'Completed');
+      showToast('Task 11 checked & locked!', 'fa-circle-check');
+    }
+
+    function checkTask12() {
+      taskState[12].score = 1;
+      const fb = document.getElementById('feedback-task12');
+      fb.innerHTML = `<strong>Condition vs. Result Clauses:</strong><ul class="list-disc pl-5 mt-1 space-y-1 text-xs sm:text-sm">
+        <li>1. <em>Condition:</em> provided there is something special... | <em>Result:</em> I'll book tickets...</li>
+        <li>2. <em>Condition:</em> as long as you can produce the payment card... | <em>Result:</em> You'll get your tickets fine</li>
+        <li>3. <em>Condition:</em> Once we leave 'Contemporary London' | <em>Result:</em> we will move into the 22nd century</li>
+        <li>4. <em>Condition:</em> Unless something dramatic happens | <em>Result:</em> I should be working here for a long time</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(12, 'Completed');
+      showToast('Task 12 checked & locked!', 'fa-circle-check');
+    }
+
+    function checkTask13() {
+      const key = { 1: 'provided', 2: 'as long as', 3: 'once', 4: 'unless' };
+      let score = 0;
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById(`t13-${i}`);
+        if (normalize(el.value) === key[i]) {
+          score++;
+          el.classList.add('answer-correct');
+        } else {
+          el.classList.add('answer-incorrect');
+        }
+      }
+      taskState[13].score = score;
+      const fb = document.getElementById('feedback-task13');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 4</div>
+        <p><strong>Key:</strong> 1. provided &bull; 2. as long as &bull; 3. Once &bull; 4. Unless.<br/><strong>Note:</strong> <em>provided</em> and <em>as long as</em> can be replaced directly by <em>if</em> without changing meaning (<em>unless</em> means <em>if... not</em>).</p>`;
+      fb.classList.remove('hidden');
+      lockSection(13, `${score}/4`);
+      showToast(`Task 13 checked: ${score}/4`, 'fa-check-double');
+    }
+
+    function checkTask14() {
+      const key = { 1: 'first', 2: 'present', 3: 'will', 4: 'bare infinitive' };
+      let score = 0;
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById(`t14-${i}`);
+        if (el.value === key[i]) {
+          score++;
+          el.classList.add('answer-correct');
+        } else {
+          el.classList.add('answer-incorrect');
+        }
+      }
+      taskState[14].score = score;
+      const fb = document.getElementById('feedback-task14');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 4</div>
+        <p><strong>Answer Key:</strong> <strong>first</strong> conditional &bull; If + <strong>present</strong> simple &bull; <strong>will</strong> + <strong>bare infinitive</strong>. (Note: modals like <em>can/should/must</em>, <em>be going to</em>, or imperatives can also be used in the result clause.)</p>`;
+      fb.classList.remove('hidden');
+      lockSection(14, `${score}/4`);
+      showToast(`Task 14 checked: ${score}/4`, 'fa-check-double');
+    }
+
+    function checkTask15() {
+      taskState[15].score = 1;
+      const fb = document.getElementById('feedback-task15');
+      fb.innerHTML = `<strong>Sample Answers:</strong><ul class="list-disc pl-5 mt-1 space-y-0.5 text-xs sm:text-sm">
+        <li>1. ...you show your student card.</li>
+        <li>2. ...we will go to the first exhibit room.</li>
+        <li>3. ...you use the map you were given.</li>
+        <li>4. ...you return to the main entrance for 4 pm.</li>
+        <li>5. ...everybody is on board.</li>
+        <li>6. ...there is a sign saying that it is allowed.</li>
+      </ul>`;
+      fb.classList.remove('hidden');
+      lockSection(15, 'Completed');
+      showToast('Task 15 checked & locked!', 'fa-circle-check');
+    }
+
+    function checkTask16() {
+      const key = {
+        1: ['david cottenham'],
+        2: ['dv12 8ha', 'dv128ha'],
+        3: ['7.30 pm', '7:30 pm', '19.30', '19:30', 'half past seven', '7.30pm', '7:30pm'],
+        4: ['60,000', '60000', '£60,000'],
+        5: ['244 510', '244510'],
+        6: ['we-move-u'],
+      };
+      let score = 0;
+      for (let i = 1; i <= 6; i++) {
+        const el = document.getElementById(`t16-${i}`);
+        if (key[i].includes(normalize(el.value))) {
+          score++;
+          el.classList.add('answer-correct');
+        } else {
+          el.classList.add('answer-incorrect');
+        }
+      }
+      const mcqKey = { 7: 'B', 8: 'C', 9: 'C' };
+      for (let q = 7; q <= 9; q++) {
+        const sel = document.querySelector(`input[name="t16-q${q}"]:checked`);
+        const card = document.getElementById(`t16-card-${q}`);
+        if (sel && sel.value === mcqKey[q]) {
+          score++;
+          card.classList.add('answer-correct');
+        } else {
+          card.classList.add('answer-incorrect');
+        }
+      }
+      taskState[16].score = score;
+      const fb = document.getElementById('feedback-task16');
+      fb.innerHTML = `<div class="font-bold mb-1">Score: ${score} / 9</div>
+        <p class="text-xs sm:text-sm"><strong>Key:</strong> 1. David Cottenham | 2. DV12 8HA | 3. 7.30 pm / 19.30 | 4. £60,000 | 5. 244 510 | 6. we-move-u | 7. B | 8. C | 9. C</p>`;
+      fb.classList.remove('hidden');
+      lockSection(16, `${score}/9`);
+      showToast(`Task 16 checked: ${score}/9`, 'fa-trophy');
+    }
+
+    // ===================== RESULTS DASHBOARD =====================
+    function buildResultsDashboard() {
+      const name = document.getElementById('studentName').value.trim() || 'Student (Name Not Entered)';
+      const date = document.getElementById('studentDate').value || 'Date Not Selected';
+      document.getElementById('res-name').textContent = name;
+      document.getElementById('res-date').textContent = date;
+
+      let totalScore = 0;
+      let totalMax = 0;
+      const gradedTasks = Object.values(taskState).filter(t => t.graded);
+      gradedTasks.forEach(t => {
+        totalScore += t.score;
+        totalMax += t.max;
+      });
+      const pct = totalMax ? Math.round((totalScore / totalMax) * 100) : 0;
+      document.getElementById('res-score').textContent = `${totalScore} / ${totalMax} (${pct}%)`;
+
+      const banner = document.getElementById('res-feedback-banner');
+      if (pct >= 85) {
+        banner.innerHTML = '🏆 <strong>Outstanding Work!</strong> You scored like a champion. Your Section 1 listening, paraphrasing, and grammar skills are sharp.';
+      } else if (pct >= 65) {
+        banner.innerHTML = '💪 <strong>Solid Performance!</strong> You have a good grasp of the unit. Review the specific recommendations below to push your score even higher.';
+      } else {
+        banner.innerHTML = '📘 <strong>Keep Grinding!</strong> Some tasks were skipped or need another look. Replay the audio files and follow the 8 action steps below.';
+      }
+
+      // Breakdown Table
+      const tbody = document.getElementById('res-table-body');
+      tbody.innerHTML = Object.values(taskState).map(t => {
+        const p = t.checked ? Math.round((t.score / t.max) * 100) : 0;
+        const barColor = !t.checked ? 'bg-slate-400' : p >= 80 ? 'bg-emerald-500' : p >= 50 ? 'bg-amber-400' : 'bg-rose-500';
+        return `
+          <tr>
+            <td class="py-2 pr-3 font-semibold">${t.label}</td>
+            <td class="py-2 pr-3 text-slate-600 dark:text-slate-300">${t.skill}</td>
+            <td class="py-2 pr-3">${t.checked ? '<span class="text-emerald-600 dark:text-emerald-400 font-bold">Checked</span>' : '<span class="text-amber-600 dark:text-amber-400 font-semibold">Pending</span>'}</td>
+            <td class="py-2 pr-3 font-mono font-bold">${t.score} / ${t.max}</td>
+            <td class="py-2">
+              <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                <div class="${barColor} h-full rounded-full" style="width:${p}%"></div>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      // 8 Dynamic Recommendations
+      const recs = [];
+      if (!taskState[2].checked || taskState[2].score < 6) {
+        recs.push('1. <strong>Synonym Precision (Task 2):</strong> Build a mini-dictionary of travel & museum synonyms (e.g., <em>book/reserve</em> vs. <em>select</em>) to spot IELTS distractors faster.');
+      } else {
+        recs.push('1. <strong>Synonym Mastery (Task 2):</strong> Strong work on odd-one-out vocabulary! Keep noticing subtle nuances in context.');
+      }
+      if (!taskState[4].checked || taskState[4].score < 4) {
+        recs.push('2. <strong>Gap-Fill Listening (Task 4):</strong> Practice reading the text before pressing play on Audio1 so you predict the exact word type (noun/adjective/ordinal).');
+      } else {
+        recs.push('2. <strong>Gap-Fill Accuracy (Task 4):</strong> Great listening for key museum details—keep checking spelling on words like <em>contemporary</em> and <em>prehistoric</em>.');
+      }
+      if (!taskState[6].checked || taskState[6].score < 8) {
+        recs.push('3. <strong>Form Completion Focus (Task 6):</strong> Replay Audio2 and pay extra attention to spelled names (<em>James Graeme</em>), postcodes (<em>E15 2TP</em>), and discount percentages.');
+      } else {
+        recs.push('3. <strong>Form Completion Star (Task 6):</strong> You nailed the booking form! Maintain strict attention to the word/number limit.');
+      }
+      if (!taskState[7].checked || taskState[7].score < 6) {
+        recs.push('4. <strong>Names, Numbers & Symbols (Task 7):</strong> Drill English email symbols (<em>dot, at, hyphen</em>), phone digit grouping (<em>double six</em>), and dates/prices aloud daily.');
+      } else {
+        recs.push('4. <strong>Symbol Fluency (Task 7):</strong> Excellent ear for how English speakers read numbers, dates, and emails.');
+      }
+      if (!taskState[10].checked || taskState[10].score < 2) {
+        recs.push('5. <strong>Multiple-Choice Paraphrasing (Task 10):</strong> Listen for the speaker’s <em>final</em> preference rather than the first option mentioned—IELTS always includes distractors.');
+      } else {
+        recs.push('5. <strong>MCQ Strategy (Task 10):</strong> Awesome job matching paraphrased audio to the correct multiple-choice option!');
+      }
+      if (!taskState[13].checked || taskState[13].score < 3 || !taskState[14].checked || taskState[14].score < 3) {
+        recs.push('6. <strong>Future Time Conditionals (Tasks 13–14):</strong> Review <em>provided, as long as, once, unless</em>—always pair them with the <strong>present simple</strong> in the condition clause.');
+      } else {
+        recs.push('6. <strong>Grammar Strength (Tasks 13–14):</strong> Strong command of future time conditionals! Try using them in your IELTS Speaking answers.');
+      }
+      if (!taskState[16].checked || taskState[16].score < 7) {
+        recs.push('7. <strong>Full Listening Endurance (Task 16):</strong> Re-listen to Audio4 with headphones to catch fast numbers (<em>244 510</em>, <em>£60,000</em>) and hyphenated website names (<em>we-move-u</em>).');
+      } else {
+        recs.push('7. <strong>Test-Ready Listening (Task 16):</strong> High score on the final Audio4 test—you are ready for IELTS Section 1!');
+      }
+      recs.push('8. <strong>Next-Step Action Plan:</strong> Complete any unchecked tasks, print this results page for Mr. Rocha, and practice reading your Task 8 & Task 15 answers out loud with a partner.');
+
+      document.getElementById('res-recommendations').innerHTML = recs.map(r => `
+        <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-700 leading-relaxed">${r}</div>
+      `).join('');
+
+      renderCharts();
+    }
+
+    function renderCharts() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const textColor = isDark ? '#f1f5f9' : '#101820';
+
+      const graded = Object.values(taskState).filter(t => t.graded);
+      let correct = 0, missed = 0, unchecked = 0;
+      graded.forEach(t => {
+        if (!t.checked) unchecked += t.max;
+        else {
+          correct += t.score;
+          missed += (t.max - t.score);
+        }
+      });
+
+      if (doughnutChartInstance) doughnutChartInstance.destroy();
+      doughnutChartInstance = new Chart(document.getElementById('doughnutChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Correct', 'Incorrect', 'Not Checked'],
+          datasets: [{
+            data: [correct, missed, unchecked],
+            backgroundColor: ['#22c55e', '#ef4444', '#FFB612'],
+            borderColor: isDark ? '#101820' : '#ffffff',
+            borderWidth: 2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { color: textColor, font: { weight: 'bold' } } }
+          }
+        }
+      });
+
+      const barLabels = graded.map(t => t.label.split(':')[0]);
+      const barData = graded.map(t => t.checked ? Math.round((t.score / t.max) * 100) : 0);
+      const barColors = ['#FFB612', '#00BFFF', '#22c55e', '#a855f7', '#f97316', '#ec4899', '#14b8a6', '#eab308'];
+
+      if (barChartInstance) barChartInstance.destroy();
+      barChartInstance = new Chart(document.getElementById('barChart'), {
+        type: 'bar',
+        data: {
+          labels: barLabels,
+          datasets: [{
+            label: 'Score %',
+            data: barData,
+            backgroundColor: barColors,
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 100,
+              ticks: { color: textColor },
+              grid: { color: isDark ? '#334155' : '#e2e8f0' }
+            },
+            x: {
+              ticks: { color: textColor },
+              grid: { display: false }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+    }
+
+    // Boot
+    window.addEventListener('DOMContentLoaded', initTasks);
+  </script>
+</body>
+</html>
